@@ -89,7 +89,44 @@
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-100 selection:text-teal-900">
+<!-- SAMPUL PEMBUKA SIMULASI DENGAN GAMBAR -->
+<section id="cover-screen" class="min-h-screen flex items-center justify-center bg-slate-900 text-white p-6">
+  <div class="max-w-2xl w-full bg-slate-800 border border-slate-700 rounded-2xl p-8 shadow-xl text-center space-y-6">
+    <!-- Gambar Sampul -->
+    <div class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+      <img
+        src="sampul.png"
+        alt="Ilustrasi Praktikum Titrasi Asam-Basa"
+        class="w-full max-h-64 object-cover mx-auto"
+      />
+    </div>
 
+    <div class="space-y-2">
+      <p class="text-sm uppercase tracking-wider text-emerald-400 font-semibold">
+        Kimia — Fase F | SMAN 2 Kepulauan Selayar
+      </p>
+      <h1 class="text-2xl md:text-3xl font-bold leading-snug">
+        Simulasi Praktikum Titrasi Asam-Basa: Menentukan Kadar Larutan Secara Virtual
+      </h1>
+      <p class="text-sm text-slate-300">
+        Guru Pengampu: Ismawati, ST, Gr, M.Pd
+      </p>
+    </div>
+
+    <div class="bg-slate-900/70 rounded-xl p-4 text-sm text-slate-200 space-y-1">
+      <p><strong>Nama Siswa:</strong> ___________________________</p>
+      <p><strong>Kelas / Absen:</strong> ___________________________</p>
+    </div>
+
+    <button
+      type="button"
+      onclick="document.getElementById('cover-screen').style.display='none'"
+      class="w-full py-3 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold transition cursor-pointer"
+    >
+      Mulai Simulasi Praktikum
+    </button>
+  </div>
+</section>
   <!-- =====================================================================
        1. HEADER & IDENTITAS PRAKTIKUM + TOMBOL DEVELOPER MODE
        ===================================================================== -->
