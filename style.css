@@ -1,0 +1,83 @@
+/* Animasi tetesan buret & goyangan erlenmeyer */
+@keyframes dropFall {
+  0% { transform: translateY(0) scale(0.85); opacity: 0.95; }
+  75% { transform: translateY(58px) scale(1); opacity: 1; }
+  100% { transform: translateY(74px) scale(1.3, 0.5); opacity: 0; }
+}
+.animate-drop {
+  animation: dropFall 0.42s cubic-bezier(0.4, 0, 0.8, 1) forwards;
+}
+
+@keyframes swirlLiquid {
+  0%, 100% { transform: rotate(0deg) translateX(0px); }
+  25% { transform: rotate(-2.2deg) translateX(-2px); }
+  75% { transform: rotate(2.2deg) translateX(2px); }
+}
+.animate-swirl {
+  transform-origin: 110px 45px;
+  animation: swirlLiquid 0.45s ease-in-out;
+}
+
+/* Transisi halus warna larutan indikator fenolftalein */
+#flask-liquid, #flask-surface {
+  transition: fill 0.25s ease, fill-opacity 0.25s ease;
+}
+
+/* Custom Scrollbar bersih */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* Pengaturan khusus Print / Cetak LKPD */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid;
+  }
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  input, textarea, select {
+    border: none !important;
+    border-bottom: 1px solid #64748b !important;
+    background: transparent !important;
+    padding-left: 0 !important;
+  }
+}
+
+/* ===== Layar masuk / daftar ===== */
+.auth-input {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem; /* 16px: mencegah zoom otomatis di iOS */
+  line-height: 1.5rem;
+}
+.auth-input::placeholder { color: #94a3b8; }
+.auth-input:focus {
+  outline: 2px solid #34d399;
+  outline-offset: 1px;
+  border-color: #34d399;
+}
+#auth-screen button:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 2px;
+}
